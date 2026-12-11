@@ -1,0 +1,11 @@
+# Jupyter'in otomatik yedekleri
+.ipynb_checkpoints/
+
+# Python önbelleği ve sanal ortam
+__pycache__/
+.venv/
+venv/
+
+# Büyük video dosyaları (01. defter test videosunu zaten yeniden üretiyor)
+*.mp4
+*.avi
